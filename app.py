@@ -38,7 +38,8 @@ st.title("📊 Customer Churn Predictor")
 st.write(
     "This app predicts whether a telecom customer is likely to **churn** "
     "(cancel their subscription) based on their account details. "
-    "Fill in the fields below and click **Predict**."
+    "Fill in the fields below and click **Predict**. By: Gelana Abdisa, Head, Dept. "
+    "of Computer Science @ Jimma University | MSc Artificial Intelligence | Lecturer & ML/DL researcher"
 )
 
 if artifact is None:
@@ -134,4 +135,4 @@ if st.button("Predict Churn", type="primary", use_container_width=True):
     )
 
 st.divider()
-st.caption("Built with Streamlit · scikit-learn · Random Forest · Telco Customer Churn dataset")
+st.caption("Built with Streamlit · scikit-learn · Random Forest · Telco Customer Churn dataset: By Gelana Abdisa(MSc in AI)")
