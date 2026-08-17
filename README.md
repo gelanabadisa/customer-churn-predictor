@@ -60,7 +60,7 @@ files inside it:
 - `requirements.txt`
 - `.gitignore`
 
-Then add your **full** dataset CSV into the same folder, named exactly:
+The dataset CSV must be in  the same folder and named as this one:
 `WA_Fn-UseC_-Telco-Customer-Churn.csv`
 
 ### 3. Open a terminal in that folder
@@ -112,60 +112,3 @@ test it.
 
 Press `Ctrl+C` in the terminal to stop the app when you're done.
 
-### 8. Put your project on GitHub (public repo)
-
-**a) Create the repository on GitHub:**
-1. Go to [github.com](https://github.com) and log in.
-2. Click the **+** icon (top right) → **New repository**.
-3. Name it something like `customer-churn-predictor`.
-4. Set visibility to **Public**.
-5. Do **not** check "Add a README" (you already have one) — leave it empty.
-6. Click **Create repository**. GitHub will show you a page with setup
-   commands — keep that page open, you'll need the repository URL from it.
-
-**b) Push your local project to GitHub:**
-
-Back in your terminal, still inside the `churn-predictor` folder, run these
-commands one at a time:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: churn prediction app"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/customer-churn-predictor.git
-git push -u origin main
-```
-
-Replace `YOUR-USERNAME` and the repository name with your actual GitHub
-username and the repo name you created. GitHub may prompt you to log in
-(via browser or a personal access token) the first time you push.
-
-**c) Refresh your GitHub repository page** — your files should now appear
-there, with your README rendered on the front page.
-
-### 9. (Optional) Deploy it live for free with Streamlit Community Cloud
-
-This lets anyone open your app in a browser without installing anything —
-great for a portfolio link.
-
-1. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with
-   your GitHub account.
-2. Click **New app**, select your `customer-churn-predictor` repository,
-   branch `main`, and main file path `app.py`.
-3. Click **Deploy**.
-
-One important note: your `.gitignore` doesn't exclude `churn_model.pkl`, but
-if the file is large, GitHub and Streamlit Cloud handle it fine as long as
-it's under 100MB. If you'd rather not commit the trained model file, you can
-add `churn_model.pkl` to `.gitignore` and instead have Streamlit Cloud run
-`train_model.py` on startup — ask me if you'd like that setup instead.
-
----
-
-## Notes
-
-- This is a portfolio/demo project. The model's predictions are only as good
-  as the training data and should not be used for real business decisions
-  without further validation, testing, and monitoring.
-- The dataset used is the well-known [Telco Customer Churn dataset](https://www.kaggle.com/datasets/blastchar/telco-customer-churn).
