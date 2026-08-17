@@ -135,4 +135,4 @@ if st.button("Predict Churn", type="primary", use_container_width=True):
     )
 
 st.divider()
-st.caption("Built with Streamlit · scikit-learn · Random Forest · Telco Customer Churn dataset: By Gelana Abdisa(MSc in AI)")
+st.caption("Built with Streamlit · scikit-learn · Random Forest · Telco Customer Churn dataset: · By Gelana Abdisa(MSc in AI)")
